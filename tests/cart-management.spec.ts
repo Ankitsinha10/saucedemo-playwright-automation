@@ -15,6 +15,10 @@
     await loginPage.gotoLoginPage();
     await loginPage.login(USERNAME, PASSWORD) ;
 
+    //Verify login is successful
+
+    await expect(page).toHaveURL(/inventory/)
+
     //Add two products to cart
 
     await inventoryPage.addItemToCart('sauce-labs-backpack');
