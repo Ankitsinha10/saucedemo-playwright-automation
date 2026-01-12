@@ -276,7 +276,7 @@ My debugging process:
 
 ## Demo Video
 
-[Will add Google Drive link here]
+https://drive.google.com/file/d/1CvIHWqeBzK1ZEyI5J4y_vBeelfIP7bt9/view?usp=drive_link
 
 ---
 
